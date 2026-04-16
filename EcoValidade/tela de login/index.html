@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <h1>EcoValidade</h1>
+    <h2>Login</h2>
+
+    <form>
+        <!-- Cadastro -->
+        <label>Perfil de Acesso:</label><br>
+        <select required>
+            <option value="">Selecione</option>
+            <option value="mercado">Mercado</option>
+            <option value="ong">ONG</option>
+        </select>
+
+        <br><br>
+
+        <label>Função:</label>
+        <select required>
+            <option>Repositor</option>
+            <option>Estoquista</option>
+            <option>Supervisor</option>
+            <option>Promotor</option>
+        </select>
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" placeholder="Digite seu email" required>
+
+        <br><br>
+
+        <!-- Senha -->
+        <label>Senha:</label><br>
+        <input type="password" placeholder="Digite sua senha" required>
+
+        <br><br>
+    </form>
+
+    <br>
+    <form>
+        <button type="submit">Entrar</button>
+    </form>
+
+    <div class="links">
+        <a href="cadastro.html">Criar conta</a>
+        <a href="recuperar.html">Esqueci minha senha</a>
+    </div>
+    
+
+</body>
+
+</html>
